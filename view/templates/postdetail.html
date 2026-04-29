@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{post.title}}</h2>
+<p>{{post.content}}</p>
+
+<a href="{%url "post_detail"  post.pk%}">All Posts</a>
+<a href="{%url "post_update"  post.pk%}">Update</a>
+<a href="{%url "post_delete"  post.pk%}">Delete</a>
+
+{% endblock  %}
