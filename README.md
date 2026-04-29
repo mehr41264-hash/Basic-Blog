@@ -1,0 +1,1 @@
+-> Created a blog website with basic features of Adding, Updating, Deleting, Viewing to practice Class Based Views(CBV's)
